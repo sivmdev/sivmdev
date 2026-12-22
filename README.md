@@ -70,7 +70,7 @@ Learning and experimenting with processor-based embedded systems, Linux developm
 
 - Modern C++ for embedded systems
 - Embedded Linux and system-level development
-- ARM architecture and low-level programming
+- Embedded kernel development
 - DSP algorithms and radar signal processing
 - Edge AI and TinyML
 - Reliable and maintainable firmware architectures
