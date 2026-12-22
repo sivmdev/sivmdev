@@ -41,9 +41,9 @@ I enjoy understanding systems from the hardware level to the application layer â
 **Signal Processing & Intelligent Systems**
 - Digital Signal Processing (DSP)
 - FFT and signal analysis
-- Kalman filtering(loading)
+- Kalman filtering (learning and exploring)
 - Radar signal processing
-- Edge AI / TinyML exploration(loading)
+- Edge AI / TinyML exploration (learning and exploring)
 
 ---
 
